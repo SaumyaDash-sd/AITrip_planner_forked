@@ -4,7 +4,7 @@ from typing import List
 from langchain.tools import tool
 from dotenv import load_dotenv
 
-class CurrencyConverterTool:
+class CurrencyConvertorTool:
     def __init__(self):
         load_dotenv()
         self.api_key = os.environ.get("EXCHANGE_RATE_API_KEY")
